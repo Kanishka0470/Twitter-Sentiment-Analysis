@@ -1,63 +1,124 @@
-# Artificial Intelligence Internship Projects - CODEC Technologies
+# 🤖 Artificial Intelligence Internship Projects - CODEC Technologies
 
-**Author:** Vanshika Tiwari  
-**Role:** AI Intern  
+**Author:** Kanishka Verma  
+**Role:** AI Intern
 
-This repository contains the project submissions for the 1-Month Artificial Intelligence Internship at CODEC Technologies. It includes two foundational projects focusing on Machine Learning and Natural Language Processing (NLP), developed using Python and Jupyter Notebooks.
-
-## 📁 Project 1: Stock Price Predictor
-A machine learning model that predicts the next day's stock closing price based on historical market data. 
-
-* **File:** `Stock_Price_Predictor.ipynb`
-* **Objective:** Train a predictive model using historical stock data to forecast future closing prices.
-* **Techniques Used:** Linear Regression, Time Series Train-Test Split, Model Evaluation (MSE, R2 Score).
-* **Libraries:** `pandas`, `numpy`, `scikit-learn`, `yfinance`, `matplotlib`.
-* **Data Source:** Real-time historical stock data fetched dynamically via the Yahoo Finance API.
----
-<img width="831" height="451" alt="Image" src="https://github.com/user-attachments/assets/665740b6-965b-41a1-b555-06f9aa35304f" />
+This repository contains the project submissions completed during the **1-Month Artificial Intelligence Internship at CODEC Technologies**. The repository includes two AI projects focused on **Machine Learning** and **Natural Language Processing (NLP)**, developed using Python and Jupyter Notebook.
 
 ---
 
-## 📁 Project 2: Sentiment Analysis on Twitter Data
-A Natural Language Processing (NLP) tool that analyzes a dataset of tweets and classifies the underlying sentiment as Positive, Negative, or Neutral.
+# 📁 Project 1: Stock Price Predictor
 
-* **File:** `Twitter_Sentiment_Analysis.ipynb`
-* **Data File:** `tweets.json`
-* **Objective:** Extract and categorize the emotional tone of social media text data.
-* **Techniques Used:** Lexicon-based Sentiment Scoring, Data Wrangling, Distribution Visualization.
-* **Libraries:** `pandas`, `nltk` (VADER SentimentIntensityAnalyzer), `matplotlib`, `seaborn`.
+**File:** Stock_Price_Predictor.ipynb
+
+### Objective
+Predict the next day's stock closing price using historical stock market data.
+
+### Techniques Used
+- Linear Regression
+- Train-Test Split
+- Model Evaluation (MSE & R² Score)
+
+### Libraries
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- yfinance
+- Matplotlib
+
+### Data Source
+Historical stock market data collected using the Yahoo Finance API.
+
 ---
-<img width="889" height="490" alt="Image" src="https://github.com/user-attachments/assets/871d8909-1a26-40aa-83f3-09f01ee625d3" />
+
+# 📁 Project 2: Twitter Sentiment Analysis
+
+**Files**
+- Twitter_Sentiment_Analysis.ipynb
+- tweets.json
+- app.py (Streamlit)
+
+### Objective
+Analyze Twitter posts and classify each tweet as:
+- 😊 Positive
+- 😐 Neutral
+- 😞 Negative
+
+### Techniques Used
+- Natural Language Processing (NLP)
+- VADER Sentiment Analysis
+- Data Visualization
+
+### Libraries
+- Python
+- Pandas
+- NLTK
+- Matplotlib
+- Seaborn
+- Streamlit
 
 ---
 
-## ⚙️ How to Run the Projects
-1. Ensure Python and Jupyter Notebook are installed on your local machine.
-2. Clone this repository:
+# ⚙️ How to Run
+
+Clone Repository
+
 ```bash
-   git clone [https://github.com/Vanshika135-svvv/codec-internship.git](https://github.com/Vanshika135-svvv/codec-internship.git)
-   cd codec-internship
+git clone https://github.com/Kanishka0470/Twitter-Sentiment-Analysis.git
 ```
-3. **Install the required dependencies:**
-   ```bash
-   pip install pandas numpy matplotlib seaborn scikit-learn yfinance nltk
 
-4. Open the Jupyter Notebooks and run the cells to execute the projects.
-## 📊 Results and Visualizations
-- The Stock Price Predictor notebook includes visualizations of actual vs predicted stock prices, along with performance metrics.
-- The Sentiment Analysis notebook provides a distribution of sentiment categories and insights into the emotional tone of the analyzed tweets.
-## 📂 Repository Structure
-```codec-internship/
+Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run Streamlit App
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 📊 Results
+
+### Stock Price Predictor
+
+- Predicts stock closing prices
+- Displays prediction performance using evaluation metrics
+
+### Twitter Sentiment Analysis
+
+- Detects Positive, Neutral and Negative tweets
+- Displays sentiment distribution using charts
+- Interactive Streamlit interface
+
+---
+
+# 📂 Repository Structure
+
+```text
 ├── Stock_Price_Predictor.ipynb
 ├── Twitter_Sentiment_Analysis.ipynb
+├── app.py
 ├── tweets.json
+├── requirements.txt
+└── README.md
 ```
-## 📌 Conclusion
-These projects demonstrate the application of machine learning and NLP techniques
-to real-world datasets, showcasing the skills acquired during the internship. 
-The Stock Price Predictor provides insights into financial forecasting, while the Sentiment Analysis offers a glimpse into social media sentiment trends. 
-Both projects serve as foundational examples for further exploration in AI and data science.
-## 📧 Contact
-For any questions or feedback regarding the projects,
-please feel free to reach out to me at 
-[vanshikatiwari135@gmail.com](mailto:vanshikatiwari135@gmail.com)
+
+---
+
+# 📌 Conclusion
+
+These projects demonstrate practical applications of Machine Learning and Natural Language Processing. They showcase skills in data preprocessing, predictive modeling, sentiment analysis, visualization, and deployment using Streamlit.
+
+---
+
+# 👩‍💻 Author
+
+**Kanishka Verma**
+
+GitHub:
+https://github.com/Kanishka0470
