@@ -1,66 +1,63 @@
-# 🤖 Artificial Intelligence Internship Projects - CODEC Technologies
+# 🐦 Twitter Sentiment Analysis using Python & Streamlit
 
 **Author:** Kanishka Verma  
 **Role:** AI Intern
 
-This repository contains the project submissions completed during the **1-Month Artificial Intelligence Internship at CODEC Technologies**. The repository includes two AI projects focused on **Machine Learning** and **Natural Language Processing (NLP)**, developed using Python and Jupyter Notebook.
-
 ---
 
-# 📁 Project 1: Stock Price Predictor
+## 📌 Project Overview
 
-**File:** Stock_Price_Predictor.ipynb
+This project performs sentiment analysis on Twitter data using Natural Language Processing (NLP). It classifies tweets into three sentiment categories:
 
-### Objective
-Predict the next day's stock closing price using historical stock market data.
-
-### Techniques Used
-- Linear Regression
-- Train-Test Split
-- Model Evaluation (MSE & R² Score)
-
-### Libraries
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- yfinance
-- Matplotlib
-
-### Data Source
-Historical stock market data collected using the Yahoo Finance API.
-
----
-
-# 📁 Project 2: Twitter Sentiment Analysis
-
-**Files**
-- Twitter_Sentiment_Analysis.ipynb
-- tweets.json
-- app.py (Streamlit)
-
-### Objective
-Analyze Twitter posts and classify each tweet as:
 - 😊 Positive
 - 😐 Neutral
 - 😞 Negative
 
-### Techniques Used
-- Natural Language Processing (NLP)
-- VADER Sentiment Analysis
-- Data Visualization
-
-### Libraries
-- Python
-- Pandas
-- NLTK
-- Matplotlib
-- Seaborn
-- Streamlit
+An interactive Streamlit application allows users to upload a Twitter JSON dataset and instantly analyze the sentiment of tweets with visual charts.
 
 ---
 
-# ⚙️ How to Run
+## 🚀 Features
+
+- Twitter Sentiment Analysis
+- NLP using NLTK VADER
+- Streamlit Web Application
+- Sentiment Classification
+- Interactive Dashboard
+- Sentiment Distribution Visualization
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- Pandas
+- NLTK (VADER)
+- Streamlit
+- Matplotlib
+- Seaborn
+
+---
+
+## 📂 Dataset
+
+Input File:
+
+tweets.json
+
+The dataset contains Twitter posts used for sentiment analysis.
+
+---
+
+## 📊 Sentiment Categories
+
+- Positive 😊
+- Neutral 😐
+- Negative 😞
+
+---
+
+## ▶️ Installation
 
 Clone Repository
 
@@ -82,27 +79,13 @@ streamlit run app.py
 
 ---
 
-# 📊 Results
-
-### Stock Price Predictor
-
-- Predicts stock closing prices
-- Displays prediction performance using evaluation metrics
-
-### Twitter Sentiment Analysis
-
-- Detects Positive, Neutral and Negative tweets
-- Displays sentiment distribution using charts
-- Interactive Streamlit interface
-
----
-
-# 📂 Repository Structure
+## 📂 Project Structure
 
 ```text
-├── Stock_Price_Predictor.ipynb
-├── Twitter_Sentiment_Analysis.ipynb
+Twitter-Sentiment-Analysis/
+│
 ├── app.py
+├── Twitter_Sentiment_Analysis.ipynb
 ├── tweets.json
 ├── requirements.txt
 └── README.md
@@ -110,13 +93,18 @@ streamlit run app.py
 
 ---
 
-# 📌 Conclusion
+## 📈 Output
 
-These projects demonstrate practical applications of Machine Learning and Natural Language Processing. They showcase skills in data preprocessing, predictive modeling, sentiment analysis, visualization, and deployment using Streamlit.
+The application:
+
+- Reads Twitter data
+- Performs sentiment analysis
+- Displays Positive, Neutral and Negative tweets
+- Shows sentiment distribution using charts
 
 ---
 
-# 👩‍💻 Author
+## 👩‍💻 Author
 
 **Kanishka Verma**
 
