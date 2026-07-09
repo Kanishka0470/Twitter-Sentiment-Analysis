@@ -1,12 +1,13 @@
-import streamlit as st
-import pandas as pd
-import nltk
-from nltk.sentiment.vader import SentimentIntensityAnalyzer
 import matplotlib.pyplot as plt
+import nltk
+import pandas as pd
+import streamlit as st
+from nltk.sentiment.vader import SentimentIntensityAnalyzer
 
-nltk.download("vader_lexicon")
+nltk.download("vader_lexicon", quiet=True)
 
 sia = SentimentIntensityAnalyzer()
+TEXT_COLUMN_CANDIDATES = ["text", "tweet", "Tweet", "content", "body", "full_text"]
 
 st.set_page_config(
     page_title="Twitter Sentiment Analysis",
@@ -47,6 +48,32 @@ def get_sentiment(text):
 
     else:
         return "Neutral", score
+
+
+def get_default_tweet_column(columns):
+    for candidate in TEXT_COLUMN_CANDIDATES:
+        if candidate in columns:
+            return columns.get_loc(candidate)
+
+    return 0
+
+
+def score_tweet_column(df, column):
+    rows = df.copy()
+    text = rows[column].fillna("").astype(str).str.strip()
+    rows = rows.loc[text != ""].copy()
+
+    sentiments = []
+    scores = []
+
+    for tweet in rows[column]:
+        sentiment, score = get_sentiment(str(tweet))
+        sentiments.append(sentiment)
+        scores.append(score)
+
+    rows["Sentiment"] = sentiments
+    rows["Score"] = scores
+    return rows
 
 
 # ----------------------------
@@ -98,25 +125,27 @@ else:
 
     if uploaded:
 
-        df = pd.read_csv(uploaded)
+        try:
+            df = pd.read_csv(uploaded)
+        except Exception as exc:
+            st.error(f"Could not read CSV file: {exc}")
+            st.stop()
+
+        if df.empty:
+            st.warning("The uploaded CSV file is empty.")
+            st.stop()
 
         column = st.selectbox(
             "Select Tweet Column",
-            df.columns
+            df.columns,
+            index=get_default_tweet_column(df.columns)
         )
 
-        sentiments = []
-        scores = []
+        df = score_tweet_column(df, column)
 
-        for tweet in df[column]:
-
-            sentiment, score = get_sentiment(str(tweet))
-
-            sentiments.append(sentiment)
-            scores.append(score)
-
-        df["Sentiment"] = sentiments
-        df["Score"] = scores
+        if df.empty:
+            st.warning("No non-empty tweet text was found in the selected column.")
+            st.stop()
 
         st.success("Analysis Completed")
 
