@@ -13,7 +13,7 @@ This project performs sentiment analysis on Twitter data using Natural Language 
 - 😐 Neutral
 - 😞 Negative
 
-An interactive Streamlit application allows users to upload a Twitter JSON dataset and instantly analyze the sentiment of tweets with visual charts.
+An interactive Streamlit application allows users to paste one tweet or upload a CSV dataset and instantly analyze sentiment with visual charts.
 
 ---
 
@@ -22,6 +22,8 @@ An interactive Streamlit application allows users to upload a Twitter JSON datas
 - Twitter Sentiment Analysis
 - NLP using NLTK VADER
 - Streamlit Web Application
+- Single-tweet and CSV batch analysis
+- Xquik CSV export support for common text columns
 - Sentiment Classification
 - Interactive Dashboard
 - Sentiment Distribution Visualization
@@ -43,9 +45,9 @@ An interactive Streamlit application allows users to upload a Twitter JSON datas
 
 Input File:
 
-tweets.json
+CSV file
 
-The dataset contains Twitter posts used for sentiment analysis.
+The upload can use common tweet text columns such as `text`, `tweet`, `Tweet`, `content`, `body`, or `full_text`. This matches reviewed Xquik exports and other Twitter/X datasets.
 
 ---
 
@@ -97,10 +99,11 @@ Twitter-Sentiment-Analysis/
 
 The application:
 
-- Reads Twitter data
+- Reads CSV Twitter/X data
 - Performs sentiment analysis
 - Displays Positive, Neutral and Negative tweets
 - Shows sentiment distribution using charts
+- Downloads a scored CSV with `Sentiment` and `Score` columns
 
 ---
 
